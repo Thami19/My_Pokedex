@@ -1,0 +1,43 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f6f8fc;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    padding: 1rem;
+    background-color: #6c79db;
+    color: white;
+}
+
+.pokemons {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+    list-style: none;
+    padding: 1rem;
+}
+
+.pokemon {
+    padding: 1rem;
+    border-radius: 1rem;
+    color: white;
+    text-align: center;
+}
+
+.fire { background-color: #ee7f30; }
+.water { background-color: #678fee; }
+.grass { background-color: #77c850; }
+
+button {
+    display: block;
+    margin: 1rem auto;
+    padding: 0.5rem 1rem;
+    background-color: #6c79db;
+    color: white;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+}
